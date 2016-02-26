@@ -9,8 +9,10 @@ Le principe de ce code HTML repose sur les différentes propriétés codées par
 
 - `position: fixed` : qui permet de placer de manière fixe (sans déplacement avec le scroll) par rapport au "viewport", i.e la fenêtre du navigateur; ici c'est la `<div id="bg">` qui est placée de cette manière afin de fonctionner comme un "canevas" sur lequel se positionnera l'image
 - `position: absolute`: qui permet de placer un élément par rapport à la position de l'élément conteneur, ici l'image par rapport à la `<div id="bg">`. Notez aussi l'usage de `margin:auto` pour centre l'image.
-- `position: relative`:  qui permet de placer un élément relativement par rapport à sa position normale; ici c'est le bloc `wrap_page` qui contient le texte qui naturellement se placera dans le coin en haut à gauche, et qui est légèrement recentré à l'aide des propriétés `margin` 
+- `position: relative`:  qui permet de placer un élément relativement par rapport à sa position normale; ici c'est le bloc `wrap_page` qui contient le texte qui naturellement se placera dans le coin en haut à gauche, et qui est légèrement recentré à l'aide des propriétés `margin` . NOtez aussi le positionnement en "altitude" avec `z-index` qui nécessite un élément "positionné" pour être effectif.
 
 **Références:**
 
 http://www.w3schools.com/css/css_positioning.asp
+http://www.w3schools.com/css/css_margin.asp
+http://www.w3schools.com/cssref/pr_pos_z-index.asp
