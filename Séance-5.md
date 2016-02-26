@@ -13,6 +13,6 @@ Le principe de ce code HTML repose sur les différentes propriétés codées par
 
 **Références:**
 
-http://www.w3schools.com/css/css_positioning.asp
-http://www.w3schools.com/css/css_margin.asp
-http://www.w3schools.com/cssref/pr_pos_z-index.asp
+- http://www.w3schools.com/css/css_positioning.asp
+- http://www.w3schools.com/css/css_margin.asp
+- http://www.w3schools.com/cssref/pr_pos_z-index.asp
