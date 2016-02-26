@@ -7,9 +7,9 @@ Le petit paragraphe de texte vous présentera succintement, et vous ajouterez un
 
 Le principe de ce code HTML repose sur les différentes propriétés codées par la règle "position" de CSS, en particulier cet exemple couvre les interactions et les comportements générés par les propriétées:
 
-- `position: fixed` : qui permet de placer de manière fixe (sans déplacement avec le scroll) par rapport au "viewport", i.e la fenêtre du navigateur
-- `position: absolute`: qui permet de placer un élément par rapport à la position de l'élément conteneur
-- `position: relative`:  qui permet de placer un élément relativement par rapport à sa position normale
+- `position: fixed` : qui permet de placer de manière fixe (sans déplacement avec le scroll) par rapport au "viewport", i.e la fenêtre du navigateur; ici c'est la `<div id="bg">` qui est placée de cette manière afin de fonctionner comme un "canevas" sur lequel se positionnera l'image
+- `position: absolute`: qui permet de placer un élément par rapport à la position de l'élément conteneur, ici l'image par rapport à la `<div id="bg">`. Notez aussi l'usage de `margin:auto` pour centre l'image.
+- `position: relative`:  qui permet de placer un élément relativement par rapport à sa position normale; ici c'est le bloc `wrap_page` qui contient le texte qui naturellement se placera dans le coin en haut à gauche, et qui est légèrement recentré à l'aide des propriétés `margin` 
 
 **Références:**
 
