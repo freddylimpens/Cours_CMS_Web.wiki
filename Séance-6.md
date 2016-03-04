@@ -2,8 +2,6 @@ Publication sur le Web et CMS
 =============================
 # Principe de mise en ligne sur le Web
 
-## Principes de base
-
 Pour héberger un site il faut avoir accès à 2 choses:
 - un espace de stockage Web (Web hosting en anglais): 2 grandes familles d'hébergement sont possibles: 
 
@@ -25,9 +23,20 @@ De plus, ce type d'architecture ne permet pas de relié de manière automatique 
 
 C'est pour permettre la mise à jour et faciliter la connexion avec des bases de données qu'on était pensé les technologies web telles que PHP, Django/Python, NodeJS, ASP.net, Java JEE, etc. Ces technologies, aliage d'un ou plusieurs languages de programmation et d'un cadre technologique (logiciels, bases de données, etc) exécutés sur des serveurs web, permettent de générer des sites web dynamiques. Ces type de sites sont  capables de mettre à jour les contenus des pages en lien avec des bases de données, et de permettre également aux internautes de modifier les données via des interfaces web plus ergonomiques.
 
+Le choix de l'hébergement va donc dépendre de la technologie d'un site dynamique. PHP associé à une base de donnée MySQL est le "combo" le plus répandu dans les offres d'hébergeurs, mais les technologies plus récentes (NodeJS, Django/Python, Ruby on Rails, etc. ) sont de plus en souvent proposées. 
+
+Dans le cadre de ce cours nous nous focaliserons sur la gestion de contenu statique, puis à la mise en place et le paramétrage de solution dynamique simple telle que WordPress.
+
 ## Exercice
 
-Nous allons effectuer un exercice de mise en ligne et mise à jour d'un site web dit "statique"
+Nous allons effectuer un exercice de mise en ligne et mise à jour d'un site web dit "statique". Nous utiliserons une solution d'hébergement web statique gratuite [Neocities](https://neocities.org) trouvée grâce à un excellent article listant [les solutions gratuites ou presque pour héberger un site web statique](http://alignedleft.com/resources/cheap-web-hosting). 
+
+1. Créez-vous un compte sur [Neocities](https://neocities.org). Attention au "username" choisi car votre URL sera du type `username.neocities.org` 
+2. vous allez ensuite construire votre site à partir de votre page personnelle développée en séance 5. 
+3. Uploadez le fichier html et les ressources associées (images, css)
+4. testez votre site. Adaptez éventuellement son architecture pour un accès plus aisé (renommez les fichiers, etc)
+5. Faites une modification du texte de présentation en local, puis mettez à jour le site
+6. 
 
 # Les CMS
 
