@@ -10,12 +10,13 @@ Publication sur le Web et CMS
 
 Pour héberger un site il faut donc avoir accès à 2 choses:
 - un espace de stockage Web (Web hosting en anglais): 2 grandes familles d'hébergement sont possibles: 
--- serveur mutualisé : infra (espace disque, RAM, bande passante, BDD, etc) partagée avec d'autres clients, mais qui permet de satisfaire les besoins d'un site simple avec une fréquentation modérée.
--- serveur dédié, ou virtualisé, etc (les technos évoluent vite dans ce type d'infrastructure): infra plus performante pour des besoins spécifiques (site custom, gros traffic, etc).
--- exemple de fournisseurs : OVH, 1&1, One.com, bluehost, etc.
+
+    * serveur mutualisé : infra (espace disque, RAM, bande passante, BDD, etc) partagée avec d'autres clients, mais qui permet de satisfaire les besoins d'un site simple avec une fréquentation modérée.
+    * serveur dédié, ou virtualisé, etc (les technos évoluent vite dans ce type d'infrastructure): infra plus performante pour des besoins spécifiques (site custom, gros traffic, etc).
+    * exemple de fournisseurs : OVH, 1&1, One.com, bluehost, etc.
 
 - un fournisseur de nom de domaine (DNS provider): vous achetez alors un nom de domaine, souvent pour 1 ou 3 ans.
--- exemple: gandi.net, mais les services de Web Hosting fournissent de plus en plus le nom de domaine également.
+  * exemple: gandi.net, mais les services de Web Hosting fournissent de plus en plus le nom de domaine également.
 
 
 # Choisir un CMS
