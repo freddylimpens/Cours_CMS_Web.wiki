@@ -7,6 +7,8 @@ Nous allons aujourd'hui procéder à l'installation d'un CMS maintenant que vous
 - s'assurer que les prérequis sont disponibles dans notre offre d'hébergement: vérifier à partir de la page ["requirements"](https://wordpress.org/about/requirements/) que l'offre disponible ([lien vers la doc](https://ged.univ-lille3.fr/nuxeo/nxfile/default/8a8d0ebb-6384-4bfd-8ef7-8df4e3461299/blobholder:0/ProcedureHebergement.pdf)) propose les éléments suivants:
    - version de PHP 
    - version de MySQL
+- récupérer le fichier https://wordpress.org/download/
+- 
 
 # Réglage de la base de données
 
