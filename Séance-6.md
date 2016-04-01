@@ -41,12 +41,3 @@ Nous allons effectuer un exercice de mise en ligne et mise à jour d'un site web
 7. Créez une autre page en uplodant un nouveau fichier html (celui du 1er exercice par exemple) et ses ressources associées. Modifiez le code pour simplifier l'architecture (un seul dossier media, etc)
 8. Etablissez un lien bidirectionnel entre les 2 pages; la page perso étant la "home" page, celle affichée en premier, ajoutez-y un lien vers l'autre page (dans le texte de présentation par exemple); dans cette autre page, ajoutez un lien vers votre home-page. Testez.
 
-
-# Les CMS
-
-Les Content Management Systems (CMS) sont une prolongation de ces technologies orientés vers la publication de contenu, la tenu de blogs, de pages éditées collaborativement, de rédactions d'articles, etc.
-
-Quelques références pour aider à choisir le CMS adapté à ses compétences et ses usages:
-
-- [Comparatif de 10 CMS parmis les plus populaires](http://code.tutsplus.com/articles/top-10-most-usable-content-management-systems--net-6493)
-- La page Wikipedia sur les CMS distingue les Web Content Management System (dédiés à la publication Web) des Content Management Systems, plus larges dans les applications (SI d'entreprise, gestion documentaire, etc): [Web Content Management System](https://en.wikipedia.org/wiki/Web_content_management_system)
